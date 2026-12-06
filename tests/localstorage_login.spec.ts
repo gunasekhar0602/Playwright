@@ -1,7 +1,7 @@
 import{test,expect} from '@playwright/test'
 
 // start with browser
-test("login as admin",async({browser})=>
+test("login as admin with local storage",async({browser})=>
 {
     // inside the context we have to provide the storageState and its path
     const context=await browser.newContext({storageState:'./storage_data/data.json'});
