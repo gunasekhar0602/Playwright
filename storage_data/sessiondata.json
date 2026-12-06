@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://sdetqa.vercel.app",
+      "localStorage": [
+        {
+          "name": "auth_session_user",
+          "value": "admin"
+        }
+      ]
+    }
+  ]
+}
