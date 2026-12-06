@@ -2,7 +2,7 @@ import{test,expect} from '@playwright/test'
 import fs from fs
 
 // start with browser
-test("login as admin",async({browser})=>
+test("login as admin with session storage",async({browser})=>
 {
     // inside the context we have to provide the storageState and its path
     const context=await browser.newContext();
