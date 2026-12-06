@@ -24,6 +24,7 @@ async function saveSessionStorage()
     })
     // Save session storage to file
     fs.writeFileSync('./storage_data/session_data.json',JSON.stringify(sessionstoragedata))
+    
     // storageState is method. It will capture the cookies() and local storage // here we are saving the details so that we are providing the file path
     await context.storageState({path:'./storage_data/sessiondata.json'})
 }
